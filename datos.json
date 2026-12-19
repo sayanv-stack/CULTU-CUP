@@ -29,6 +29,12 @@
    "nombre": "STALLIONS",
    "logo": "img/logo-nol-c1432fbb.webp",
    "orden": 5
+  },
+  {
+   "id": "sigma-fury",
+   "nombre": "SIGMA FURY",
+   "logo": "img/logo-sigma-fury-6a5d57bd.webp",
+   "orden": 6
   }
  ],
  "fichas": [
