@@ -781,6 +781,18 @@
    "instagram": null,
    "partidas": 0,
    "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 6,
+   "nombre": "DK SOLECITO",
+   "bandera": "py",
+   "nacionalidad": "Paraguaya",
+   "rol": "GRANADERO",
+   "foto": "img/dk-e-sports-6-1b42a693.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
   }
  ],
  "hash": "fb5df8728c9fbfd73c0ff3f39f9469366773dcc6dc192780f42e273adb1b4732"
