@@ -35,6 +35,54 @@
    "nombre": "SIGMA FURY",
    "logo": "img/logo-sigma-fury-6a5d57bd.webp",
    "orden": 6
+  },
+  {
+   "id": "auxen-e-sport",
+   "nombre": "AUXEN E-SPORT",
+   "logo": "img/logo-auxen-e-sport-7730812c.webp",
+   "orden": 7
+  },
+  {
+   "id": "gxh-sport",
+   "nombre": "GXH SPORT",
+   "logo": "img/logo-gxh-sport-0f4758bd.webp",
+   "orden": 8
+  },
+  {
+   "id": "wickers",
+   "nombre": "WICKERS",
+   "logo": "img/logo-wickers-c7bd8dc1.webp",
+   "orden": 9
+  },
+  {
+   "id": "nakamas-esports",
+   "nombre": "NAKAMAS ESPORTS",
+   "logo": "img/logo-nakamas-esports-a4df9b25.webp",
+   "orden": 10
+  },
+  {
+   "id": "bc-acdm",
+   "nombre": "BC ACDM",
+   "logo": "img/logo-bc-acdm-8411ea91.webp",
+   "orden": 11
+  },
+  {
+   "id": "rayados-e-sports",
+   "nombre": "RAYADOS E-SPORTS",
+   "logo": "img/logo-rayados-e-sports-b66b4178.webp",
+   "orden": 12
+  },
+  {
+   "id": "dk-e-sports",
+   "nombre": "DK E-SPORTS",
+   "logo": "img/logo-dk-e-sports-ad1e00d1.webp",
+   "orden": 13
+  },
+  {
+   "id": "lms-esports",
+   "nombre": "LMS ESPORTS",
+   "logo": "img/logo-lms-esports-8f353659.webp",
+   "orden": 14
   }
  ],
  "fichas": [
@@ -526,6 +574,210 @@
    "nacionalidad": "Dominicano",
    "rol": "RUSHER",
    "foto": "img/sigma-fury-5-406f37f6.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 1,
+   "nombre": "NK ABI",
+   "bandera": "mx",
+   "nacionalidad": "Mexicana",
+   "rol": "RUSHER",
+   "foto": "img/nakamas-esports-1-1b7e9a29.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 2,
+   "nombre": "NK  YERLIS",
+   "bandera": "co",
+   "nacionalidad": "Colombiana",
+   "rol": "RUSHER",
+   "foto": "img/nakamas-esports-2-9ec9026a.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 6,
+   "nombre": "NK  JEY",
+   "bandera": "mx",
+   "nacionalidad": "Mexicana",
+   "rol": "RUSHER",
+   "foto": "img/nakamas-esports-6-6ba04a1d.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 3,
+   "nombre": "NK  YAZI",
+   "bandera": "mx",
+   "nacionalidad": "Mexicana",
+   "rol": "RUSHER",
+   "foto": "img/nakamas-esports-3-abe6327d.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 4,
+   "nombre": "NK  MSHITA",
+   "bandera": "ec",
+   "nacionalidad": "Ecuatoriana",
+   "rol": "RUSHER",
+   "foto": "img/nakamas-esports-4-5d43bb05.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "nakamas-esports",
+   "slot": 5,
+   "nombre": "NK  PAO",
+   "bandera": "co",
+   "nacionalidad": "Colombiana",
+   "rol": null,
+   "foto": "img/nakamas-esports-5-164b70e9.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 1,
+   "nombre": "GXH PLAGAFXP",
+   "bandera": "gt",
+   "nacionalidad": "Guatemalteco",
+   "rol": "RUSHER",
+   "foto": "img/gxh-sport-1-2fd33823.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 2,
+   "nombre": "GXH JOHN7",
+   "bandera": "gt",
+   "nacionalidad": "Guatemalteco",
+   "rol": "RUSHER",
+   "foto": "img/gxh-sport-2-5bbd6571.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 3,
+   "nombre": "GXH NEMIKIN7",
+   "bandera": "gt",
+   "nacionalidad": "Guatemalteco",
+   "rol": "RUSHER",
+   "foto": "img/gxh-sport-3-010cd9b9.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 4,
+   "nombre": "GXH SOMBRA7",
+   "bandera": "ve",
+   "nacionalidad": "Venezolano",
+   "rol": "GRANADERO",
+   "foto": "img/gxh-sport-4-5f7cf692.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 5,
+   "nombre": "GXH GHOST",
+   "bandera": "ni",
+   "nacionalidad": "Nicaragüense",
+   "rol": "SNIPER",
+   "foto": null,
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "gxh-sport",
+   "slot": 6,
+   "nombre": "GXH CHRIZKKK",
+   "bandera": "ni",
+   "nacionalidad": "Nicaragüense",
+   "rol": "SNIPER",
+   "foto": null,
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 1,
+   "nombre": "DK SAMUX",
+   "bandera": "co",
+   "nacionalidad": "Colombiano",
+   "rol": "SOPORTE",
+   "foto": "img/dk-e-sports-1-5312db93.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 2,
+   "nombre": "DK JAMEX",
+   "bandera": "ec",
+   "nacionalidad": "Ecuatoriano",
+   "rol": "SOPORTE",
+   "foto": "img/dk-e-sports-2-13cc575f.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 3,
+   "nombre": "DK VICKING",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "RUSHER",
+   "foto": "img/dk-e-sports-3-5a785669.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 4,
+   "nombre": "DK BRICEÑO",
+   "bandera": "ve",
+   "nacionalidad": "Venezolano",
+   "rol": "RUSHER",
+   "foto": "img/dk-e-sports-4-0cf1a16c.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "dk-e-sports",
+   "slot": 5,
+   "nombre": "DK NEGEX",
+   "bandera": "co",
+   "nacionalidad": "Colombiano",
+   "rol": "SNIPER",
+   "foto": "img/dk-e-sports-5-ec8eadfc.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
