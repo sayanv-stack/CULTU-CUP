@@ -937,6 +937,78 @@
    "instagram": null,
    "partidas": 0,
    "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 1,
+   "nombre": "AX LOBOCHINN",
+   "bandera": "pe",
+   "nacionalidad": "Peruano",
+   "rol": "RUSHER",
+   "foto": "img/auxen-e-sport-1-762617a9.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 2,
+   "nombre": "AX MANU.Z11",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "SNIPER",
+   "foto": "img/auxen-e-sport-2-7924de8f.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 3,
+   "nombre": "AX GAZCA",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "SNIPER",
+   "foto": "img/auxen-e-sport-3-0b628034.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 4,
+   "nombre": "AX OMAR",
+   "bandera": "cl",
+   "nacionalidad": "Chileno",
+   "rol": "RUSHER",
+   "foto": "img/auxen-e-sport-4-777d3856.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 5,
+   "nombre": "AX LEONZINXZ",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "SOPORTE",
+   "foto": "img/auxen-e-sport-5-eb3573e5.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "auxen-e-sport",
+   "slot": 6,
+   "nombre": "AX SACRO",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "GRANADERO",
+   "foto": "img/auxen-e-sport-6-d118da7f.webp",
+   "instagram": null,
+   "partidas": 0,
+   "kills": 0
   }
  ],
  "hash": "fb5df8728c9fbfd73c0ff3f39f9469366773dcc6dc192780f42e273adb1b4732"
