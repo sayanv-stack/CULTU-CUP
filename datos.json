@@ -329,12 +329,12 @@
   {
    "grupo": "talento",
    "slot": 4,
-   "nombre": null,
-   "nacionalidad": null,
-   "bandera": null,
+   "nombre": "EPYDEMIUS JR",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
    "rol": "ANALISTA",
-   "foto": null,
-   "instagram": null,
+   "foto": "img/talento-4-89d42975.webp",
+   "instagram": "https://www.instagram.com/epy_jr_h1n1?jplx=NnZ6c3d4ZjJhYXFj",
    "partidas": 0,
    "kills": 0
   },
