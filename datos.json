@@ -425,11 +425,11 @@
   {
    "grupo": "nol",
    "slot": 1,
-   "nombre": "SL YOANDRY",
-   "bandera": "gt",
-   "nacionalidad": "Guatemalteco",
+   "nombre": "SL MIGUE",
+   "bandera": "hn",
+   "nacionalidad": "Hondureño",
    "rol": "RUSHER",
-   "foto": "img/nol-1-ed95875b.webp",
+   "foto": "img/nol-1-615a9313.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
@@ -665,11 +665,11 @@
   {
    "grupo": "gxh-sport",
    "slot": 2,
-   "nombre": "GXH JOHN7",
-   "bandera": "gt",
-   "nacionalidad": "Guatemalteco",
+   "nombre": "GXH WEROHIGH",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
    "rol": "RUSHER",
-   "foto": "img/gxh-sport-2-5bbd6571.webp",
+   "foto": null,
    "instagram": null,
    "partidas": 0,
    "kills": 0
@@ -929,11 +929,11 @@
   {
    "grupo": "bc-acdm",
    "slot": 6,
-   "nombre": "BC ESTEBAN",
-   "bandera": "co",
-   "nacionalidad": "Colombiano",
-   "rol": "SOPORTE",
-   "foto": "img/bc-acdm-6-5113fb1a.webp",
+   "nombre": "BC DAVIS",
+   "bandera": "pa",
+   "nacionalidad": "Panameño",
+   "rol": "SNIPER",
+   "foto": "img/bc-acdm-6-40a65605.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
