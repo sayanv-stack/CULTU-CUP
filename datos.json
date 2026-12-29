@@ -49,12 +49,6 @@
    "orden": 8
   },
   {
-   "id": "wickers",
-   "nombre": "WICKERS",
-   "logo": "img/logo-wickers-c7bd8dc1.webp",
-   "orden": 9
-  },
-  {
    "id": "nakamas-esports",
    "nombre": "NAKAMAS ESPORTS",
    "logo": "img/logo-nakamas-esports-a4df9b25.webp",
@@ -65,12 +59,6 @@
    "nombre": "BC ACDM",
    "logo": "img/logo-bc-acdm-8411ea91.webp",
    "orden": 11
-  },
-  {
-   "id": "rayados-e-sports",
-   "nombre": "RAYADOS E-SPORTS",
-   "logo": "img/logo-rayados-e-sports-b66b4178.webp",
-   "orden": 12
   },
   {
    "id": "dk-e-sports",
