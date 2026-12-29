@@ -8,7 +8,7 @@
   },
   {
    "id": "m3x",
-   "nombre": "M3X Xz ESPORTS",
+   "nombre": "M3X Zx ESPORTS",
    "logo": "img/logo-m3x-04eb5b5f.webp",
    "orden": 2
   },
@@ -280,37 +280,13 @@
   },
   {
    "grupo": "talento",
-   "slot": 1,
-   "nombre": "Fernanda",
-   "nacionalidad": "Guatemalteca",
-   "bandera": "gt",
-   "rol": "CASTER",
-   "foto": "img/talento-1-292f55ad.webp",
-   "instagram": "https://www.instagram.com/its.fernandaagt",
-   "partidas": 0,
-   "kills": 0
-  },
-  {
-   "grupo": "talento",
    "slot": 2,
-   "nombre": null,
-   "nacionalidad": null,
+   "nombre": "TSIAGO",
    "bandera": null,
+   "nacionalidad": null,
    "rol": "CASTER",
-   "foto": null,
+   "foto": "img/talento-2-00fd9cf8.webp",
    "instagram": null,
-   "partidas": 0,
-   "kills": 0
-  },
-  {
-   "grupo": "talento",
-   "slot": 3,
-   "nombre": "MAD",
-   "bandera": "mx",
-   "nacionalidad": "Mexicano",
-   "rol": "HOST",
-   "foto": "img/talento-3-d90c9772.webp",
-   "instagram": "https://www.instagram.com/maddesing51?knvt=ZXd4emlpcjN1NzVn",
    "partidas": 0,
    "kills": 0
   },
@@ -329,12 +305,12 @@
   {
    "grupo": "talento",
    "slot": 5,
-   "nombre": null,
-   "nacionalidad": null,
-   "bandera": null,
+   "nombre": "YINSITA",
+   "bandera": "mx",
+   "nacionalidad": "Mexicana",
    "rol": "ANALISTA",
-   "foto": null,
-   "instagram": null,
+   "foto": "img/talento-5-fcef43c0.webp",
+   "instagram": "https://www.instagram.com/yinpau23?gwpx=MTJ5aThxZXZwdDNkZA==",
    "partidas": 0,
    "kills": 0
   },
@@ -995,6 +971,18 @@
    "rol": "GRANADERO",
    "foto": "img/auxen-e-sport-6-d118da7f.webp",
    "instagram": null,
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "talento",
+   "slot": 6,
+   "nombre": "MAD",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "HOST",
+   "foto": "img/talento-6-4cc12fa3.webp",
+   "instagram": "https://www.instagram.com/maddesing51?jplx=NnhjYWJucHBwMWcz",
    "partidas": 0,
    "kills": 0
   }
