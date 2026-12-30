@@ -485,7 +485,7 @@
   {
    "grupo": "sigma-fury",
    "slot": 6,
-   "nombre": "SFY ZIXK1NG",
+   "nombre": "SFY YAN",
    "bandera": "do",
    "nacionalidad": "Dominicano",
    "rol": "RUSHER",
@@ -509,7 +509,7 @@
   {
    "grupo": "sigma-fury",
    "slot": 2,
-   "nombre": "SFY ANGELITO",
+   "nombre": "SFY ANGELXP",
    "bandera": "do",
    "nacionalidad": "Dominicano",
    "rol": "GRANADERO",
@@ -533,7 +533,7 @@
   {
    "grupo": "sigma-fury",
    "slot": 5,
-   "nombre": "SFY AKANNE",
+   "nombre": "SFY AKAGOD",
    "bandera": "do",
    "nacionalidad": "Dominicano",
    "rol": "RUSHER",
@@ -977,12 +977,12 @@
   {
    "grupo": "talento",
    "slot": 6,
-   "nombre": "MAD",
-   "bandera": "mx",
-   "nacionalidad": "Mexicano",
-   "rol": "HOST",
-   "foto": "img/talento-6-4cc12fa3.webp",
-   "instagram": "https://www.instagram.com/maddesing51?jplx=NnhjYWJucHBwMWcz",
+   "nombre": "MARTINA MUÑOZ",
+   "bandera": "ar",
+   "nacionalidad": "Argentina",
+   "rol": "ANALISTA",
+   "foto": "img/talento-6-d45f7a9b.webp",
+   "instagram": "https://www.instagram.com/munozmartinaa?bqrl=MXkxOXN4ODZhenRvOA==",
    "partidas": 0,
    "kills": 0
   },
@@ -995,6 +995,18 @@
    "rol": "CASTER",
    "foto": "img/talento-1-1408f2d7.webp",
    "instagram": "https://www.instagram.com/trash_ito?lqvp=aDQ5OXEwaGYxem14",
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "talento",
+   "slot": 7,
+   "nombre": "MAD",
+   "bandera": "mx",
+   "nacionalidad": "Mexicano",
+   "rol": "HOST",
+   "foto": "img/talento-7-4cc12fa3.webp",
+   "instagram": "https://www.instagram.com/maddesing51?jplx=NnhjYWJucHBwMWcz",
    "partidas": 0,
    "kills": 0
   }
