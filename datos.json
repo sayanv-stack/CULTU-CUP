@@ -282,8 +282,8 @@
    "grupo": "talento",
    "slot": 2,
    "nombre": "TSIAGO",
-   "bandera": null,
-   "nacionalidad": null,
+   "bandera": "pe",
+   "nacionalidad": "Peruano",
    "rol": "CASTER",
    "foto": "img/talento-2-00fd9cf8.webp",
    "instagram": null,
@@ -983,6 +983,18 @@
    "rol": "HOST",
    "foto": "img/talento-6-4cc12fa3.webp",
    "instagram": "https://www.instagram.com/maddesing51?jplx=NnhjYWJucHBwMWcz",
+   "partidas": 0,
+   "kills": 0
+  },
+  {
+   "grupo": "talento",
+   "slot": 1,
+   "nombre": "TRASH",
+   "bandera": "ar",
+   "nacionalidad": "Argentino",
+   "rol": "CASTER",
+   "foto": "img/talento-1-1408f2d7.webp",
+   "instagram": "https://www.instagram.com/trash_ito?lqvp=aDQ5OXEwaGYxem14",
    "partidas": 0,
    "kills": 0
   }
