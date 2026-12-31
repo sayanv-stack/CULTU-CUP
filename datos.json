@@ -141,7 +141,7 @@
    "bandera": "mx",
    "nacionalidad": "Mexicano",
    "rol": "SNIPER",
-   "foto": "img/m3x-1-63090669.webp",
+   "foto": "img/m3x-1-26280db0.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
@@ -165,7 +165,7 @@
    "bandera": "do",
    "nacionalidad": "Dominicano",
    "rol": "GRANADERO",
-   "foto": "img/m3x-3-e819758c.webp",
+   "foto": "img/m3x-3-b5a179d8.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
@@ -257,11 +257,11 @@
   {
    "grupo": "afa",
    "slot": 5,
-   "nombre": "AFA MIMI",
+   "nombre": "AFA MAJO",
    "bandera": "mx",
    "nacionalidad": "Mexicana",
    "rol": "RUSHER",
-   "foto": "img/afa-5-c53575bb.webp",
+   "foto": "img/afa-5-9039b4b8.webp",
    "instagram": null,
    "partidas": 0,
    "kills": 0
@@ -521,11 +521,11 @@
   {
    "grupo": "sigma-fury",
    "slot": 4,
-   "nombre": "SFY JOYKING",
+   "nombre": "SFY DNLXYXD",
    "bandera": "do",
    "nacionalidad": "Dominicano",
-   "rol": "RUSHER",
-   "foto": "img/sigma-fury-4-32c3d4b9.webp",
+   "rol": "SOPORTE",
+   "foto": null,
    "instagram": null,
    "partidas": 0,
    "kills": 0
